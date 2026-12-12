@@ -10,7 +10,7 @@ layout: ../layouts/BaseLayout.astro
 <center>
 
 #### vem
-*(Em breve novas atualizações)*
+*(Em breve)*
 
 <br>
 
