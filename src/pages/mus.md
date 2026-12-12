@@ -40,7 +40,7 @@ Enjoy!
 </div>
 
 
-<div class="musdivs">
+<div class="musdivs" id="silencio">
 
 #### [#](/mus#silencio) Silêncio de Chão (2021)
 <div class="pt">
@@ -93,7 +93,7 @@ The program can be found by [clicking here](/mus/silencio).
 </div>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="brutal">
 
 #### [#](/mus#brutal) BRUTAL (2021)
 <div class="pt">
@@ -142,7 +142,7 @@ To access photos and a presentation video, [click here](/mus/brutal).
 </div>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="engenhoca">
 
 #### [#](/mus#engenhoca) engenhoca (2021)
 <div class="pt">
@@ -182,7 +182,7 @@ To download the patch and listen to recordings with the system, [click here](/mu
 </div>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="welcomebach">
 
 #### [#](/mus#welcomebach) welcomeBach (2020)
 <div class="pt">
@@ -228,7 +228,7 @@ Contributions are welcome!
 </div>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="emersao">
 
 #### [#](/mus#emersao) emersão (2020), 8'
 <div class="pt">
@@ -268,7 +268,7 @@ December 2019
 </div>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="ping">
 
 #### [#](/mus#ping) PING (2019), 15'
 <div class="pt">
@@ -319,7 +319,7 @@ interaction between musicians and the system.
 </div>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="agora">
 
 #### [#](/mus#agora) ágora (2019)
 <div class="pt">
@@ -364,7 +364,7 @@ a concert at the first *FIM: Festival Improvisada Música*, in November 2019.
 <audio controls><source src="/mus/agora.mp3" type="audio/mp3"></audio>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="decampo">
 
 #### [#](/mus#decampo) decampo (2019), 6'
 <div class="pt">
@@ -403,7 +403,7 @@ January - March 2019
 </div>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="carnaval">
 
 #### [#](/mus#carnaval) carnaval (2019), 1'
 <div class="pt">
@@ -436,7 +436,7 @@ March 2019
 <audio controls><source src="/mus/carnaval.mp3" type="audio/mp3"></audio>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="bifurcacoes">
 
 #### [#](/mus#bifurcacoes) bifurcações (2018), 7'
 <div class="pt">
@@ -481,9 +481,9 @@ Reduced stereo version:
 <audio controls><source src="/mus/bifurcacoes.mp3" type="audio/mp3"></audio>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="pracaseis">
 
-#### [#](/mus#praca6) praçaseis (2018), 46'
+#### [#](/mus#pracaseis) praçaseis (2018), 46'
 <div class="pt">
 
 *Música de ruído em praça pública*
@@ -529,7 +529,7 @@ June 2018
 </div>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="dysgraphia">
 
 #### [#](/mus#dysgraphia) dysgraphia (2018), 3'
 <div class="pt">
@@ -570,7 +570,7 @@ March 2018
 </div>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="maestrandom">
 
 #### [#](/mus#maestrandom) maestRandom (2017), 10'
 <div class="pt">
@@ -612,7 +612,7 @@ the ensemble members.
 <audio controls><source src="/mus/maestrandom.mp3" type="audio/mp3"></audio>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="cadaeco">
 
 #### [#](/mus#cadaeco) cadaeco (2016), 24'
 <div class="pt">
@@ -661,7 +661,7 @@ July - December 2015
 </div>
 
 </div>
-<div class="musdivs">
+<div class="musdivs" id="quatrocordas">
 
 #### [#](/mus#quatrocordas) quatrocordas (2015), 5'
 <div class="pt">
