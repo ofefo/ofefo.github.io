@@ -268,6 +268,37 @@ December 2019
 </div>
 
 </div>
+
+<div class="musdivs" id="sinusitis">
+
+#### [#](/mus#sinusitis) sinusitis (2019), 2'
+<div class="pt">
+
+*Improvisação eletroacústica*
+
+</div>
+<div class="en">
+
+*Electroacoustic improvisation*
+
+</div>
+
+<div class="pt">
+
+Dezembro 2019
+
+</div>
+<div class="en">
+
+December 2019
+
+</div>
+
+<audio controls><source src="/mus/sinusitis.mp3" type="audio/mp3"></audio>
+
+</div>
+
+
 <div class="musdivs" id="ping">
 
 #### [#](/mus#ping) PING (2019), 15'
@@ -406,7 +437,7 @@ January - March 2019
 
 <div class="musdivs" id="desassossego">
 
-#### [#](/mus#bifurcacoes) desassossego (2019), 5'
+#### [#](/mus#desassossego) desassossego (2019), 5'
 <div class="pt">
 
 *Clarineta e live-electronics*
