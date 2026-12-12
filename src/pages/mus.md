@@ -403,6 +403,52 @@ January - March 2019
 </div>
 
 </div>
+
+<div class="musdivs" id="desassossego">
+
+#### [#](/mus#bifurcacoes) desassossego (2019), 5'
+<div class="pt">
+
+*Clarineta e live-electronics*
+
+</div>
+<div class="en">
+
+*Clarinet and live-electronics*
+
+</div>
+
+<div class="pt">
+
+Um hálito de música ou de sonho, uma inquietação na ponta da
+língua... (agir é repousar?) ...uma busca por qualquer coisa que
+faça quase sentir, uma espera por qualquer coisa que faça não
+pensar.
+
+Estreiada por Emília Carneiro no Conservatório da UFMG.
+Junho 2019
+
+Versão reduzida para estéreo:
+
+</div>
+<div class="en">
+
+A breath of music or a dream, a restlessness on the tip of the
+tongue... (is acting a form of resting?) ...a search for something
+that makes one almost feel, a waiting for something that makes
+one stop thinking.
+
+Premiered by Emília Carneiro at the UFMG Conservatory.
+June 2019
+
+Reduced version for stereo:
+
+</div>
+
+<audio controls><source src="/mus/desassossego.mp3" type="audio/mp3"></audio>
+
+</div>
+
 <div class="musdivs" id="carnaval">
 
 #### [#](/mus#carnaval) carnaval (2019), 1'
